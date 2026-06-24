@@ -22,6 +22,20 @@ The upload root should be the public website folder, often called `public_html`,
 - Email: `m@imr-resourcesuk.com`
 - Address: `63 Dennis Lane, Stanmore, HA7 4JU, UK`
 
+## Live deployment
+
+- Host: GitHub Pages
+- Repository: `https://github.com/4nkush/imr-resourcesuk-site`
+- Live URL: `http://imr-resourcesuk.com/`
+- DNS provider: 123-reg / domaincontrol nameservers
+- Root `A` records:
+  - `185.199.108.153`
+  - `185.199.109.153`
+  - `185.199.110.153`
+  - `185.199.111.153`
+- `www` CNAME: `imr-resourcesuk.com.`
+- HTTPS: pending GitHub certificate issuance after DNS propagation
+
 ## 123-reg / hosting steps
 
 1. Log in to 123-reg.
