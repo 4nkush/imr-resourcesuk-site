@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 96" role="img" aria-labelledby="title desc">
+  <title id="title">IMR Resources UK logo</title>
+  <desc id="desc">IMR monogram with a resource supply line motif.</desc>
+  <rect width="320" height="96" fill="none"/>
+  <g fill="none" stroke-linecap="square" stroke-linejoin="miter">
+    <path d="M21 74V22h15v52H21Z" fill="#ffffff"/>
+    <path d="M52 74V22h15l16 25 16-25h15v52H99V47L87 66h-8L67 47v27H52Z" fill="#ffffff"/>
+    <path d="M130 74V22h36c13 0 22 8 22 20 0 8-4 15-12 18l15 14h-21l-12-12h-13v12h-15Zm15-25h19c5 0 8-3 8-7s-3-7-8-7h-19v14Z" fill="#ffffff"/>
+    <path d="M207 30h89" stroke="#d6ad3b" stroke-width="7"/>
+    <path d="M207 48h68" stroke="#b86b2d" stroke-width="7"/>
+    <path d="M207 66h49" stroke="#ffffff" stroke-width="7"/>
+  </g>
+</svg>
