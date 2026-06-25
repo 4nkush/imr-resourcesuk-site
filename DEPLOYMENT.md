@@ -26,15 +26,31 @@ The upload root should be the public website folder, often called `public_html`,
 
 - Host: GitHub Pages
 - Repository: `https://github.com/4nkush/imr-resourcesuk-site`
-- Live URL: `http://imr-resourcesuk.com/`
+- Live URL: `https://imr-resourcesuk.com/`
 - DNS provider: 123-reg / domaincontrol nameservers
 - Root `A` records:
   - `185.199.108.153`
   - `185.199.109.153`
   - `185.199.110.153`
   - `185.199.111.153`
-- `www` CNAME: `imr-resourcesuk.com.`
-- HTTPS: pending GitHub certificate issuance after DNS propagation
+- `www` CNAME: `4nkush.github.io.`
+- GitHub Pages custom domain: `imr-resourcesuk.com`
+- HTTPS: enable **Enforce HTTPS** in GitHub Pages after GitHub finishes issuing the certificate.
+
+## HTTPS fix
+
+The site files use relative asset paths, so there should be no mixed-content issue.
+If `https://imr-resourcesuk.com` shows a certificate-name error, the domain is
+reaching GitHub Pages but GitHub has not attached the custom-domain certificate yet.
+
+1. In GitHub, open the repository settings.
+2. Go to **Pages**.
+3. Confirm **Custom domain** is `imr-resourcesuk.com`.
+4. Wait for the DNS/certificate check to pass.
+5. Turn on **Enforce HTTPS**.
+6. Re-test:
+   - `https://imr-resourcesuk.com`
+   - `https://www.imr-resourcesuk.com`
 
 ## 123-reg / hosting steps
 
